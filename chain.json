@@ -1,0 +1,10 @@
+[
+    {
+        "index": 0,
+        "timestamp": 1765524420.0124576,
+        "data": "Genesis Block",
+        "previous_hash": "0",
+        "nonce": 0,
+        "hash": "dc7f0f01b95dbb876369ed48a609e02113ef9f590a62f116418ad8a6d0ab9a45"
+    }
+]
